@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+
+# Generated dataset splits
+/train.csv
+/val.csv
+/final_test.csv
+/split_metadata.json
+
+# Generated experiment outputs
+/advanced_feature_analysis/
+/ctgan_outputs/
+/metrics/
+/visualizations/
+/advanced_models/
+/models/
+/*.pkl
+/*.joblib
+
+# Local notes / temporary files
+/rendered_*/
+/tmp/

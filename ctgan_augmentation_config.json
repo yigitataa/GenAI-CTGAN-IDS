@@ -1,0 +1,38 @@
+{
+  "description": "CTGAN augmentation target counts for V3. Benign is intentionally not augmented.",
+  "levels": {
+    "conservative": {
+      "Analysis": 3000,
+      "Worms": 3000,
+      "Backdoor": 3000,
+      "Shellcode": 8000,
+      "DoS": 15000,
+      "Generic": 15000,
+      "Reconnaissance": 20000,
+      "Exploits": 30000,
+      "Fuzzers": 30000
+    },
+    "medium": {
+      "Analysis": 8000,
+      "Worms": 8000,
+      "Backdoor": 8000,
+      "Shellcode": 15000,
+      "DoS": 30000,
+      "Generic": 30000,
+      "Reconnaissance": 45000,
+      "Exploits": 60000,
+      "Fuzzers": 60000
+    },
+    "aggressive": {
+      "Analysis": 15000,
+      "Worms": 15000,
+      "Backdoor": 15000,
+      "Shellcode": 30000,
+      "DoS": 60000,
+      "Generic": 60000,
+      "Reconnaissance": 80000,
+      "Exploits": 100000,
+      "Fuzzers": 100000
+    }
+  }
+}
